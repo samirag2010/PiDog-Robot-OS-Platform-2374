@@ -17,6 +17,15 @@ The project combines two related but distinct efforts:
 
 The original eight-scene story, *Chorizo & PiDough: The Lost Star*, provides a narrative framework for these technical experiments. The repository does **not** establish that the complete story was performed autonomously.
 
+## Final Project Video
+
+[Watch Chorizo and PiDough: The Lost Star – Final Project Compilation](Videos/Chorizo_and_PiDough_Final_Project_Compilation_GitHub.mp4)
+
+The final project compilation presents the development,
+technical details, and demonstrations of Chorizo and PiDough,
+highlighting the individual and collaborative accomplishments
+of Groups 4 and 6 throughout the semester.
+
 ## 🐕 Meet the Robots
 
 ### Chorizo — Group 6
@@ -86,8 +95,9 @@ PiDog-Robot-OS-Platform-2374/
 │       └── ITAI_2374_Final_Project_Group4_Group6.docx
 ├── Videos/
 │   ├── README.md
-│   ├── Chorizo Individual/       # nine individual demo videos
-│   └── Collaborative Videos/    # six cooperative test recordings
+│   ├── Chorizo Individual/      # nine individual demo videos
+│   ├── Collaborative Videos/   # six cooperative test recordings
+│   └── Chorizo_and_PiDough_Final_Project_Compilation_GitHub.mp4
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -100,7 +110,7 @@ PiDog-Robot-OS-Platform-2374/
 | [Presentation](Presentation/README.md) | Final project PowerPoint |
 | [Scripts](Scripts/README.md) | Python controllers, setup instructions, and limitations |
 | [Story](Story/README.md) | Narrative outline and combined final report |
-| [Videos](Videos/README.md) | Individual and collaborative test footage |
+| [Videos](Videos/README.md) | Final project compilation, individual demonstrations, and collaborative test footage |
 
 ## ⚙️ Hardware and Software
 
