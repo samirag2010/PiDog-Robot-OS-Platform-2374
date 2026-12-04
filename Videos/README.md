@@ -2,6 +2,15 @@
 
 This folder collects recordings of individual Chorizo demonstrations and cooperative search experiments. The filenames describe the recorded activities; they are not independent proof of every feature working successfully.
 
+## Final Project Video
+
+[Chorizo and PiDough: Final Project Compilation](Chorizo_and_PiDough_Final_Project_Compilation_GitHub.mp4)
+
+This final video brings together the robotics project highlights,
+demonstrations, and technical details, showcasing the individual
+and collaborative development of Chorizo and PiDough throughout
+the semester.
+
 ## Chorizo individual demonstrations
 
 [Browse Chorizo videos](Chorizo%20Individual/)
@@ -35,6 +44,6 @@ Failed trials are kept intentionally to document troubleshooting, not just succe
 
 ## Notes
 
-Videos are hosted as files in the repository; download a video if GitHub's in-browser preview does not play it smoothly. There is currently no separate PiDough-only video folder.
+Videos are hosted as files in the repository; download a video if GitHub's in-browser preview does not play it smoothly. 
 
 For technical implementation details, see [Scripts](../Scripts/README.md).
